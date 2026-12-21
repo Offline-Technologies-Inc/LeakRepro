@@ -1,0 +1,93 @@
+name: LeakRepro
+options:
+  bundleIdPrefix: com.okee
+  deploymentTarget:
+    iOS: "17.4"
+  xcodeVersion: "16.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: NWQW27Y43Y
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    GENERATE_INFOPLIST_FILE: NO
+
+targets:
+  LeakRepro:
+    type: application
+    platform: iOS
+    sources:
+      - path: LeakRepro
+        excludes:
+          - Info.plist
+          - LeakRepro.entitlements
+      - path: Shared
+    info:
+      path: LeakRepro/Info.plist
+    entitlements:
+      path: LeakRepro/LeakRepro.entitlements
+      properties:
+        com.apple.developer.family-controls: true
+        com.apple.security.application-groups:
+          - group.com.okee.leakrepro
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.okee.leakrepro
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        TARGETED_DEVICE_FAMILY: "1"
+    dependencies:
+      - target: LeakReproMonitor
+        embed: true
+      - target: LeakReproReport
+        embed: true
+        codeSign: true
+
+  LeakReproMonitor:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: LeakReproMonitor
+        excludes:
+          - Info.plist
+          - LeakReproMonitor.entitlements
+      - path: Shared
+    info:
+      path: LeakReproMonitor/Info.plist
+    entitlements:
+      path: LeakReproMonitor/LeakReproMonitor.entitlements
+      properties:
+        com.apple.developer.family-controls: true
+        com.apple.security.application-groups:
+          - group.com.okee.leakrepro
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.okee.leakrepro.monitor
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+
+  LeakReproReport:
+    type: extensionkit-extension
+    platform: iOS
+    sources:
+      - path: LeakReproReport
+        excludes:
+          - Info.plist
+          - LeakReproReport.entitlements
+      - path: Shared
+    info:
+      path: LeakReproReport/Info.plist
+    entitlements:
+      path: LeakReproReport/LeakReproReport.entitlements
+      properties:
+        com.apple.developer.family-controls: true
+        com.apple.security.application-groups:
+          - group.com.okee.leakrepro
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.okee.leakrepro.report
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES

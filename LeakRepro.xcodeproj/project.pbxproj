@@ -1,0 +1,555 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		137B0095CAC0B78B66BCCE65 /* ReproShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8255A9191E3D2E3712B27B07 /* ReproShared.swift */; };
+		5AAC91E9B03952150F699AE6 /* LeakReproReportExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81F59267E450338A277438C9 /* LeakReproReportExtension.swift */; };
+		63D46FC63FA79366B9972F13 /* LeakReproApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D42CCCA8FDB4F31493264CA6 /* LeakReproApp.swift */; };
+		76EF37A2A46BC9FF91E43407 /* LeakReproReport.appex in Embed ExtensionKit Extensions */ = {isa = PBXBuildFile; fileRef = E4617FF03746E721B830C15F /* LeakReproReport.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		78FB08EC89AB3ABCD4E138D8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7582888489C4FFF8E1BAE350 /* ContentView.swift */; };
+		7DDFC562BFBCEF00009210AB /* DeviceActivityMonitorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6364C883F226229C190161D2 /* DeviceActivityMonitorExtension.swift */; };
+		B2AECABD5BFEE76535C96AD4 /* LeakReproMonitor.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 636EDD9FF7189A99D0441967 /* LeakReproMonitor.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D0EBBC62A94661E96565D105 /* ReproShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8255A9191E3D2E3712B27B07 /* ReproShared.swift */; };
+		E98DCCF03AAB0D0914F4F2A9 /* ReproShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8255A9191E3D2E3712B27B07 /* ReproShared.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C630B3F4F2437B83B07464CF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 70653F121EF48EBC697FCF8F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5869BF24CB4939D421FC1A03;
+			remoteInfo = LeakReproReport;
+		};
+		F9CF2C4A710F5EB27F76EE86 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 70653F121EF48EBC697FCF8F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 47733707BCB197A9AA406A8E;
+			remoteInfo = LeakReproMonitor;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4D42D29A8AC1AFC4DB1B1747 /* Embed ExtensionKit Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(EXTENSIONS_FOLDER_PATH)";
+			dstSubfolderSpec = 16;
+			files = (
+				76EF37A2A46BC9FF91E43407 /* LeakReproReport.appex in Embed ExtensionKit Extensions */,
+			);
+			name = "Embed ExtensionKit Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B24AB8A31D1626FE7716124E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B2AECABD5BFEE76535C96AD4 /* LeakReproMonitor.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		6364C883F226229C190161D2 /* DeviceActivityMonitorExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceActivityMonitorExtension.swift; sourceTree = "<group>"; };
+		636EDD9FF7189A99D0441967 /* LeakReproMonitor.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = LeakReproMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		7582888489C4FFF8E1BAE350 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		81F59267E450338A277438C9 /* LeakReproReportExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeakReproReportExtension.swift; sourceTree = "<group>"; };
+		8255A9191E3D2E3712B27B07 /* ReproShared.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReproShared.swift; sourceTree = "<group>"; };
+		D42CCCA8FDB4F31493264CA6 /* LeakReproApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeakReproApp.swift; sourceTree = "<group>"; };
+		DB0B9BF6FBFA0E8CCB6AE95F /* LeakRepro.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LeakRepro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E4617FF03746E721B830C15F /* LeakReproReport.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.extensionkit-extension"; includeInIndex = 0; path = LeakReproReport.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0D50F287AACEAB81FFC92875 /* LeakReproMonitor */ = {
+			isa = PBXGroup;
+			children = (
+				6364C883F226229C190161D2 /* DeviceActivityMonitorExtension.swift */,
+			);
+			path = LeakReproMonitor;
+			sourceTree = "<group>";
+		};
+		4D990B148B4058D1F51F505E = {
+			isa = PBXGroup;
+			children = (
+				9F613772861537116248BF3C /* LeakRepro */,
+				0D50F287AACEAB81FFC92875 /* LeakReproMonitor */,
+				EDCC7EC9CC327CCA4642A4E1 /* LeakReproReport */,
+				88978322ABED55ED82A82758 /* Shared */,
+				D1F35F75AE02735D50AD8151 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		88978322ABED55ED82A82758 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				8255A9191E3D2E3712B27B07 /* ReproShared.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		9F613772861537116248BF3C /* LeakRepro */ = {
+			isa = PBXGroup;
+			children = (
+				7582888489C4FFF8E1BAE350 /* ContentView.swift */,
+				D42CCCA8FDB4F31493264CA6 /* LeakReproApp.swift */,
+			);
+			path = LeakRepro;
+			sourceTree = "<group>";
+		};
+		D1F35F75AE02735D50AD8151 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DB0B9BF6FBFA0E8CCB6AE95F /* LeakRepro.app */,
+				636EDD9FF7189A99D0441967 /* LeakReproMonitor.appex */,
+				E4617FF03746E721B830C15F /* LeakReproReport.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EDCC7EC9CC327CCA4642A4E1 /* LeakReproReport */ = {
+			isa = PBXGroup;
+			children = (
+				81F59267E450338A277438C9 /* LeakReproReportExtension.swift */,
+			);
+			path = LeakReproReport;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		47733707BCB197A9AA406A8E /* LeakReproMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 43F7CE3F874608FDEAF4856A /* Build configuration list for PBXNativeTarget "LeakReproMonitor" */;
+			buildPhases = (
+				7DD45145359E8C88AD05217B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LeakReproMonitor;
+			packageProductDependencies = (
+			);
+			productName = LeakReproMonitor;
+			productReference = 636EDD9FF7189A99D0441967 /* LeakReproMonitor.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		5869BF24CB4939D421FC1A03 /* LeakReproReport */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D04EC97F8ADA9804B5A16ECD /* Build configuration list for PBXNativeTarget "LeakReproReport" */;
+			buildPhases = (
+				BCCE1FE83FCF52809174F077 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LeakReproReport;
+			packageProductDependencies = (
+			);
+			productName = LeakReproReport;
+			productReference = E4617FF03746E721B830C15F /* LeakReproReport.appex */;
+			productType = "com.apple.product-type.extensionkit-extension";
+		};
+		C4D96616C0DA1FFDF0040910 /* LeakRepro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC51925A4A291F41F7A3A0AB /* Build configuration list for PBXNativeTarget "LeakRepro" */;
+			buildPhases = (
+				82E24EE6F5A9D215673251A8 /* Sources */,
+				B24AB8A31D1626FE7716124E /* Embed Foundation Extensions */,
+				4D42D29A8AC1AFC4DB1B1747 /* Embed ExtensionKit Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				33D7CA870C26F5548D8BFE4D /* PBXTargetDependency */,
+				5DC67EBBA8A1DB2DA0837FF1 /* PBXTargetDependency */,
+			);
+			name = LeakRepro;
+			packageProductDependencies = (
+			);
+			productName = LeakRepro;
+			productReference = DB0B9BF6FBFA0E8CCB6AE95F /* LeakRepro.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		70653F121EF48EBC697FCF8F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					47733707BCB197A9AA406A8E = {
+						DevelopmentTeam = NWQW27Y43Y;
+						ProvisioningStyle = Automatic;
+					};
+					5869BF24CB4939D421FC1A03 = {
+						DevelopmentTeam = NWQW27Y43Y;
+						ProvisioningStyle = Automatic;
+					};
+					C4D96616C0DA1FFDF0040910 = {
+						DevelopmentTeam = NWQW27Y43Y;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = F80D6BF1DB3725AC6C4BBB8C /* Build configuration list for PBXProject "LeakRepro" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4D990B148B4058D1F51F505E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D1F35F75AE02735D50AD8151 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C4D96616C0DA1FFDF0040910 /* LeakRepro */,
+				47733707BCB197A9AA406A8E /* LeakReproMonitor */,
+				5869BF24CB4939D421FC1A03 /* LeakReproReport */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7DD45145359E8C88AD05217B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7DDFC562BFBCEF00009210AB /* DeviceActivityMonitorExtension.swift in Sources */,
+				137B0095CAC0B78B66BCCE65 /* ReproShared.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		82E24EE6F5A9D215673251A8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				78FB08EC89AB3ABCD4E138D8 /* ContentView.swift in Sources */,
+				63D46FC63FA79366B9972F13 /* LeakReproApp.swift in Sources */,
+				E98DCCF03AAB0D0914F4F2A9 /* ReproShared.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BCCE1FE83FCF52809174F077 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5AAC91E9B03952150F699AE6 /* LeakReproReportExtension.swift in Sources */,
+				D0EBBC62A94661E96565D105 /* ReproShared.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		33D7CA870C26F5548D8BFE4D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 47733707BCB197A9AA406A8E /* LeakReproMonitor */;
+			targetProxy = F9CF2C4A710F5EB27F76EE86 /* PBXContainerItemProxy */;
+		};
+		5DC67EBBA8A1DB2DA0837FF1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5869BF24CB4939D421FC1A03 /* LeakReproReport */;
+			targetProxy = C630B3F4F2437B83B07464CF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1D9E6E9E8E3009E2BB044D37 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = NWQW27Y43Y;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4CD96FCB0802DC2FA4664695 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LeakRepro/LeakRepro.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = LeakRepro/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.okee.leakrepro;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		86FF93505B67AE5D00C395B2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = LeakReproMonitor/LeakReproMonitor.entitlements;
+				INFOPLIST_FILE = LeakReproMonitor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.okee.leakrepro.monitor;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9D347A3403562C0807CBC47E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = LeakReproReport/LeakReproReport.entitlements;
+				INFOPLIST_FILE = LeakReproReport/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.okee.leakrepro.report;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9DDC3B57ABC69768A2C6DB16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LeakRepro/LeakRepro.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = LeakRepro/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.okee.leakrepro;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C26F621A9B13BFC5928F2688 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = LeakReproMonitor/LeakReproMonitor.entitlements;
+				INFOPLIST_FILE = LeakReproMonitor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.okee.leakrepro.monitor;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F120DCB7B731EBC8B31883A0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = NWQW27Y43Y;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FDB25A6F28D4584B5E4F417C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = LeakReproReport/LeakReproReport.entitlements;
+				INFOPLIST_FILE = LeakReproReport/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.okee.leakrepro.report;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		43F7CE3F874608FDEAF4856A /* Build configuration list for PBXNativeTarget "LeakReproMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				86FF93505B67AE5D00C395B2 /* Debug */,
+				C26F621A9B13BFC5928F2688 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CC51925A4A291F41F7A3A0AB /* Build configuration list for PBXNativeTarget "LeakRepro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9DDC3B57ABC69768A2C6DB16 /* Debug */,
+				4CD96FCB0802DC2FA4664695 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D04EC97F8ADA9804B5A16ECD /* Build configuration list for PBXNativeTarget "LeakReproReport" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9D347A3403562C0807CBC47E /* Debug */,
+				FDB25A6F28D4584B5E4F417C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F80D6BF1DB3725AC6C4BBB8C /* Build configuration list for PBXProject "LeakRepro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F120DCB7B731EBC8B31883A0 /* Debug */,
+				1D9E6E9E8E3009E2BB044D37 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 70653F121EF48EBC697FCF8F /* Project object */;
+}
