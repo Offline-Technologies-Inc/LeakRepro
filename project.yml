@@ -27,6 +27,11 @@ targets:
       - path: Shared
     info:
       path: LeakRepro/Info.plist
+      properties:
+        CFBundleDisplayName: LeakRepro
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
     entitlements:
       path: LeakRepro/LeakRepro.entitlements
       properties:
@@ -36,8 +41,6 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.okee.leakrepro
-        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
-        INFOPLIST_KEY_UILaunchScreen_Generation: YES
         TARGETED_DEVICE_FAMILY: "1"
     dependencies:
       - target: LeakReproMonitor
@@ -57,6 +60,11 @@ targets:
       - path: Shared
     info:
       path: LeakReproMonitor/Info.plist
+      properties:
+        CFBundleDisplayName: LeakReproMonitor
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.deviceactivity.monitor-extension
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).DeviceActivityMonitorExtension
     entitlements:
       path: LeakReproMonitor/LeakReproMonitor.entitlements
       properties:
@@ -80,6 +88,10 @@ targets:
       - path: Shared
     info:
       path: LeakReproReport/Info.plist
+      properties:
+        CFBundleDisplayName: LeakReproReport
+        EXAppExtensionAttributes:
+          EXExtensionPointIdentifier: com.apple.deviceactivityui.report-extension
     entitlements:
       path: LeakReproReport/LeakReproReport.entitlements
       properties:
